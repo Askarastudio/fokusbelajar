@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- KRITERIA: PROJECT WEB PRIBADI - Halaman untuk mengisi rencana belajar -->
+  <title>FokusBelajar PJJ | Rencana Belajar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- KRITERIA: PENGENALAN DASAR CSS - Link stylesheet untuk styling -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- KRITERIA: ELEMEN SEMANTIK HTML - Header dengan judul -->
+  <header class="container">
+    <h1>Buat Rencana Belajar</h1>
+    <p class="tagline">Form inti untuk menetapkan target harian.</p>
+  </header>
+
+  <!-- KRITERIA: ELEMEN SEMANTIK HTML - Navbar dengan nav element -->
+  <div class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html">FokusBelajar</a>
+      <nav aria-label="Menu utama">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="rencana.html">Rencana</a></li>
+          <li><a href="timer.html">Pomodoro</a></li>
+          <li><a href="audio.html">Audio</a></li>
+          <li><a href="video.html">Video</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <!-- KRITERIA: ELEMEN SEMANTIK HTML - Main element untuk konten utama -->
+  <main class="container">
+    <!-- KRITERIA: ELEMEN SEMANTIK HTML - Section untuk bagian form -->
+    <section class="card">
+      <h2>Form Rencana Belajar</h2>
+      
+      <!-- KRITERIA: FORM PADA HTML - Elemen <form> lengkap dengan berbagai tipe input -->
+      <form id="rencana-form">
+        <!-- KRITERIA: FORM - Input text untuk nama pengguna -->
+        <div>
+          <label for="nama">Nama</label>
+          <input id="nama" name="nama" type="text" placeholder="Nama lengkap" required />
+        </div>
+        <!-- KRITERIA: FORM - Input text untuk kelas/prodi -->
+        <div>
+          <label for="kelas">Kelas/Prodi</label>
+          <input id="kelas" name="kelas" type="text" placeholder="SI501 / Sistem Informasi" required />
+        </div>
+        
+        <!-- KRITERIA: FORM - Textarea untuk input teks panjang (target belajar) -->
+        <div>
+          <label for="target">Target belajar hari ini</label>
+          <textarea id="target" name="target" rows="4" placeholder="Contoh: rangkum 2 bab dan buat 1 mind map" required></textarea>
+        </div>
+        <!-- KRITERIA: FORM - Select dropdown untuk memilih durasi -->
+        <div>
+          <label for="durasi">Durasi</label>
+          <select id="durasi" name="durasi" required>
+            <option value="25">25 menit</option>
+            <option value="50">50 menit</option>
+            <option value="75">75 menit</option>
+          </select>
+        </div>
+        <!-- KRITERIA: FORM - Input tipe time untuk memilih jam mulai -->
+        <div>
+          <label for="mulai">Waktu mulai</label>
+          <input id="mulai" name="mulai" type="time" required />
+        </div>
+        
+        <!-- KRITERIA: FORM - Radio button untuk pilihan tunggal (tingkat distraksi) -->
+        <fieldset class="card">
+          <legend>Tingkat distraksi</legend>
+          <label><input type="radio" name="distraksi" value="rendah" required /> Rendah</label>
+          <label><input type="radio" name="distraksi" value="sedang" /> Sedang</label>
+          <label><input type="radio" name="distraksi" value="tinggi" /> Tinggi</label>
+        </fieldset>
+        <!-- KRITERIA: FORM - Checkbox untuk pilihan ganda (hambatan utama) -->
+        <fieldset class="card">
+          <legend>Hambatan utama</legend>
+          <label><input type="checkbox" name="hambatan" value="notifikasi" /> Notifikasi</label>
+          <label><input type="checkbox" name="hambatan" value="ngantuk" /> Ngantuk</label>
+          <label><input type="checkbox" name="hambatan" value="overthinking" /> Overthinking</label>
+          <label><input type="checkbox" name="hambatan" value="chatting" /> Chatting</label>
+          <label><input type="checkbox" name="hambatan" value="lainnya" /> Lainnya</label>
+        </fieldset>
+        <!-- KRITERIA: FORM - Tombol submit dan reset -->
+        <div class="form-actions">
+          <button class="button" type="submit">Submit</button>
+          <button class="button" type="reset">Reset</button>
+        </div>
+      </form>
+      <div id="rencana-notice"></div>
+    </section>
+
+    <!-- KRITERIA: ELEMEN SEMANTIK HTML - Section untuk hasil output -->
+    <section class="card">
+      <p>Contoh tampilan hasil setelah submit (statis):</p>
+      <div class="grid">
+        <div>
+          <p><strong>Nama:</strong> <span id="hasil-nama">-</span></p>
+          <p><strong>Prodi:</strong> <span id="hasil-kelas">-</span></p>
+          <p><strong>Durasi:</strong> <span id="hasil-durasi">-</span></p>
+        </div>
+        <div>
+          <p><strong>Target:</strong> <span id="hasil-target">-</span></p>
+          <p><strong>Mulai:</strong> <span id="hasil-mulai">-</span></p>
+          <p><strong>Metode:</strong> <span id="hasil-metode">-</span></p>
+        </div>
+      </div>
+      <p><strong>Tingkat distraksi:</strong> <span id="hasil-distraksi">-</span></p>
+      <p><strong>Hambatan utama:</strong> <span id="hasil-hambatan">-</span></p>
+      <!-- KRITERIA: PROJECT WEB PRIBADI (AI) - Output rekomendasi dari AI -->
+      <div class="card">
+        <h3>Rekomendasi AI</h3>
+        <p><strong>Jenis AI:</strong> Rule-Based Artificial Intelligence</p>
+        <p><strong>Metode paling sesuai:</strong> <span id="hasil-rekomendasi">-</span></p>
+        <p><strong>Saran cepat:</strong></p>
+        <ul id="hasil-saran">
+          <li>-</li>
+        </ul>
+      </div>
+    </section>
+
+    <aside class="aside-tip">
+      <strong>Tips cepat:</strong> batasi target jadi 1 hal besar + 1 hal kecil.
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 FokusBelajar PJJ. Semua hak dilindungi.</p>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

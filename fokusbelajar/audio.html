@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- KRITERIA: PROJECT WEB PRIBADI - Halaman audio fokus -->
+  <title>FokusBelajar PJJ | Audio Fokus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- KRITERIA: PENGENALAN DASAR CSS - Stylesheet untuk styling -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- KRITERIA: ELEMEN SEMANTIK HTML - Header -->
+  <header class="container">
+    <h1>Audio Fokus</h1>
+    <p class="tagline">Pilih suara latar yang bikin belajar lebih stabil.</p>
+  </header>
+
+  <!-- KRITERIA: ELEMEN SEMANTIK HTML - Navigation -->
+  <div class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html">FokusBelajar</a>
+      <nav aria-label="Menu utama">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="rencana.html">Rencana</a></li>
+          <li><a href="timer.html">Pomodoro</a></li>
+          <li><a href="audio.html">Audio</a></li>
+          <li><a href="video.html">Video</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <!-- KRITERIA: ELEMEN SEMANTIK HTML - Main -->
+  <main class="container">
+    <!-- KRITERIA: ELEMEN SEMANTIK HTML - Section dengan articles -->
+    <section class="grid">
+      
+      <!-- KRITERIA: ELEMEN SEMANTIK HTML - Article 1 -->
+      <!-- KRITERIA: MENAMBAHKAN AUDIO PADA HTML - Audio element dengan atribut controls -->
+      <article class="card">
+        <h2>Lofi Study</h2>
+        <!-- Audio player dengan kontrol play/pause/volume -->
+        <!-- src: Path ke file audio -->
+        <!-- controls: Menampilkan player controls -->
+        <audio controls src="assets/audio/lofi.mp3"></audio>
+        <p>Kapan cocok: saat perlu mood santai dan fokus ringan.</p>
+      </article>
+      <!-- KRITERIA: ELEMEN SEMANTIK HTML - Article 2 -->
+      <!-- KRITERIA: MENAMBAHKAN AUDIO PADA HTML - Audio element kedua -->
+      <article class="card">
+        <audio controls src="assets/audio/white-noise.mp3"></audio>
+        <p>Kapan cocok: saat banyak suara sekitar.</p>
+      </article>
+      <!-- KRITERIA: ELEMEN SEMANTIK HTML - Article 3 -->
+      <!-- KRITERIA: MENAMBAHKAN AUDIO PADA HTML - Audio element ketiga -->
+      <article class="card">
+        <audio controls src="assets/audio/rain.mp3"></audio>
+        <p>Kapan cocok: saat ingin suasana tenang dan stabil.</p>
+      </article>
+    </section>
+
+    <!-- KRITERIA: ELEMEN SEMANTIK HTML - Section untuk informasi -->
+    <section class="card">
+      <ul>
+        <li>Gunakan volume aman, cukup sebagai latar.</li>
+        <li>Hindari volume terlalu keras untuk kesehatan telinga.</li>
+        <li>Gunakan headset hanya jika perlu.</li>
+      </ul>
+    </section>
+
+    <!-- KRITERIA: ELEMEN SEMANTIK HTML - Aside untuk tips -->
+    <aside class="aside-tip">
+      <strong>Catatan:</strong> atur volume di bawah 60% untuk sesi panjang.
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 FokusBelajar PJJ. Semua hak dilindungi.</p>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- KRITERIA: PROJECT WEB PRIBADI - Judul yang menggambarkan purpose web -->
+  <title>FokusBelajar PJJ | Beranda</title>
+  <!-- KRITERIA: PENGENALAN DASAR CSS - Import stylesheet eksternal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- KRITERIA: ELEMEN SEMANTIK HTML - Menggunakan <header> untuk bagian atas -->
+  <header class="container">
+    <h1>FokusBelajar PJJ</h1>
+    <p class="tagline">Teman belajar PJJ yang rapi, ringan, dan fokus.</p>
+  </header>
+
+  <!-- KRITERIA: ELEMEN SEMANTIK HTML - Menggunakan <nav> untuk navigasi menu -->
+  <div class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html">FokusBelajar</a>
+      <nav aria-label="Menu utama">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="rencana.html">Rencana</a></li>
+          <li><a href="timer.html">Pomodoro</a></li>
+          <li><a href="audio.html">Audio</a></li>
+          <li><a href="video.html">Video</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <!-- KRITERIA: ELEMEN SEMANTIK HTML - Menggunakan <main> untuk konten utama -->
+  <main class="container">
+    <!-- KRITERIA: ELEMEN SEMANTIK HTML - Menggunakan <section> untuk bagian konten -->
+    <section id="hero">
+      <div>
+        <span class="badge">#Fokus25</span>
+        <h2>Belajar Fokus 25 Menit, Konsisten Tiap Hari</h2>
+        <p>Rancang tujuan belajar, jalankan Pomodoro, dan pakai audio fokus agar sesi PJJ lebih terarah.</p>
+        <a class="button" href="rencana.html">Buat Rencana Belajar</a>
+      </div>
+      <div class="hero-card">
+        <h3>Ringkasan Fitur</h3>
+        <p>Semua kebutuhan fokusmu ada di satu tempat: rencana belajar, timer Pomodoro, audio fokus, dan video panduan.</p>
+        <div class="grid">
+          <div class="card">
+            <h4>Rencana Belajar</h4>
+            <p>Susun target harian yang jelas.</p>
+          </div>
+          <div class="card">
+            <h4>Audio Fokus</h4>
+            <p>Lofi, white noise, rain ambience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="section-title"><span></span>Masalah Umum Mahasiswa PJJ</h3>
+      <div class="grid">
+        <article class="card">
+          <h3>Distraksi HP</h3>
+          <p>Notifikasi membuat fokus pecah dan waktu belajar terpotong.</p>
+        </article>
+        <article class="card">
+          <h3>Tidak Punya Jadwal</h3>
+          <p>Belajar jadi tidak konsisten karena waktu tidak dibatasi.</p>
+        </article>
+        <article class="card">
+          <h3>Kebiasaan Menunda</h3>
+          <p>Mulai selalu terlambat karena target terlalu besar.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="section-title"><span></span>Fitur Utama</h3>
+      <div class="grid">
+        <article class="card">
+          <h3>Rencana Belajar</h3>
+          <p>Form inti untuk menetapkan target dan durasi belajar.</p>
+        </article>
+        <article class="card">
+          <h3>Audio Fokus</h3>
+          <p>Playlist lofi, white noise, rain ambience.</p>
+        </article>
+        <article class="card">
+          <h3>Video Panduan</h3>
+          <p>Materi singkat belajar efektif untuk PJJ.</p>
+        </article>
+        <article class="card">
+          <h3>Teknik Pomodoro</h3>
+          <p>25 menit fokus + 5 menit istirahat.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- KRITERIA: ELEMEN SEMANTIK HTML - Menggunakan <aside> untuk konten sampingan/tips -->
+    <aside class="aside-tip">
+      <strong>Tips 30 detik:</strong> tulis 1 target, matikan notifikasi, mulai 25 menit.
+    </aside>
+  </main>
+
+  <!-- KRITERIA: ELEMEN SEMANTIK HTML - Menggunakan <footer> untuk bagian bawah website -->
+  <footer>
+    <p>&copy; 2026 FokusBelajar PJJ. Semua hak dilindungi.</p>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
